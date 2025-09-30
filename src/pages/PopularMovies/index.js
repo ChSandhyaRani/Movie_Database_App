@@ -34,7 +34,7 @@ const PopularMovies = () => {
 
   return (
     <div className="page-container">
-      <h1 className="page-title">Popular Movies</h1>
+      <h1 className="page-title">Popular</h1>
       {loading ? (
         <p className="loading-text">Loading...</p>
       ) : (

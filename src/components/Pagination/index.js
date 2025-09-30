@@ -11,16 +11,35 @@ const Pagination = ({currentPage, totalPages, onPageChange}) => {
 
   return (
     <div className="pagination">
+      <button
+        type="button"
+        onClick={() => onPageChange(currentPage - 1)}
+        disabled={currentPage === 1}
+        className="pagination-btn"
+      >
+        Prev
+      </button>
+
       {pageNumbers.map(num => (
         <button
           type="button"
           key={num}
           onClick={() => onPageChange(num)}
-          className={num === currentPage ? 'active' : ''}
+          className={`pagination-btn ${num === currentPage ? 'active' : ''}`}
         >
           {num}
         </button>
       ))}
+
+      <button
+        type="button"
+        data-testid="next-button"
+        onClick={() => onPageChange(currentPage + 1)}
+        disabled={currentPage === totalPages}
+        className="pagination-btn"
+      >
+        Next
+      </button>
     </div>
   )
 }
