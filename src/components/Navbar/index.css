@@ -1,0 +1,139 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #121212;
+  padding: 12px 24px;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.navbar-left {
+  flex: 1;
+  min-width: 150px;
+}
+
+.navbar-title {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  color: #f5c518;
+  margin: 0;
+}
+
+.navbar-title:hover {
+  opacity: 0.8;
+}
+
+.navbar-center {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  min-width: 200px;
+}
+
+.nav-button {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.nav-button:hover {
+  background-color: #333;
+}
+
+.active {
+  background-color: #f5c518;
+  color: #121212;
+}
+
+/* Right section: Search form */
+.navbar-right {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.search-form {
+  display: flex;
+  width: 100%;
+  max-width: 320px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-button {
+  background-color: #f5c518;
+  border: none;
+  color: #121212;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 0 4px 4px 0;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #ddb30d;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    gap: 16px;
+  }
+  .navbar-left,
+  .navbar-center,
+  .navbar-right {
+    flex: 1 1 100%;
+    min-width: unset;
+    justify-content: center !important;
+  }
+  .navbar-center {
+    gap: 12px;
+  }
+  .search-form {
+    max-width: 100%;
+  }
+  .search-input {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-title {
+    font-size: 20px;
+  }
+  .nav-button {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+  .search-button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
